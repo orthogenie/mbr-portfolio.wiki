@@ -1,11 +1,11 @@
 # Navigation
 
 ## Home
-- [Home](./home.md)
+- [Home](home)
 
 ## Requirements
-- [Requirements](./requirements/requirements.md)
-- [Tech Discovery](./requirements/tech-discovery.md)
+- [Requirements](requirements/requirements)
+- [Tech Discovery](requirements/tech-discovery)
 
 ## Technology
-- [Language](./technology/language.md)
+- [Language](technology/language)
