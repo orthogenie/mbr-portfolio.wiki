@@ -1,11 +1,14 @@
 # Navigation
 
 ## Home
-- [Home](home)
+
+- [Home](Home)
 
 ## Requirements
-- [Requirements](requirements/requirements)
-- [Tech Discovery](requirements/tech-discovery)
+
+- [Requirements](Requirements)
+- [Tech Discovery](Tech-Discovery)
 
 ## Technology
-- [Language](technology/language)
+
+- [Language](Language)
