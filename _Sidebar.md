@@ -11,4 +11,5 @@
 
 ## Technology
 
-- [Language](Language)
+- [Language](Languages)
+- [Deployment](Deployment)
